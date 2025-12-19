@@ -1,0 +1,84 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-image: linear-gradient(to left,rgb(247, 200, 154),rgb(219, 99, 1));
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+a{
+    color:  rgb(250, 249, 249);
+    text-decoration: none;
+}
+ul{ 
+    width: 60%;
+    list-style: none;
+    justify-content: center;
+    display: flex;
+    
+    justify-content: space-evenly;
+}
+.container{
+    width: 90%;
+    height: 610px;
+    background-image: linear-gradient(rgba(247, 201, 154, 0.68),rgba(30, 28, 27, 0.477)),
+    url(yu.jpg);
+    background-size: cover;
+    background-position: center;
+
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+.loge{
+    font-size: 30px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: blanchedalmond;
+}
+.container:hover{
+    background-image: linear-gradient(to right,rgba(245, 214, 184, 0.68),transparent),
+    url(yu.jpg);
+}
+
+header ul li a:hover{
+    color: black;
+    
+}
+ul a{
+    border-bottom: 2px solid transparent;
+}
+ul a:hover{
+    border-bottom-color:rgb(6, 6, 6) ;
+}
+.content{
+    color: aliceblue;
+    width: 20rem;
+    padding: 30px;
+}
+.content h2{
+    font-size: 100px;
+}
+.content p{
+    letter-spacing: 3px;
+    width: 350px;
+    padding: 20px 0;
+}
+.content button{
+    font-size: 30px;
+    border-radius: 10px;
+    background-color: bisque;
+    padding:  6px 10px;
+    border: 2px solid transparent;
+    cursor: pointer;
+}
+.content button:hover{
+    background-color: transparent;
+    background-color: rgb(255, 197, 153);
+}
